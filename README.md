@@ -227,6 +227,6 @@ python3 studies/crosscheck.py         # 独立数学对照 + 600 例模糊测试
 
 ---
 
-## 8. 开源协议
+## 8. 许可协议
 
-本项目基于 [MIT License](./LICENSE) 开源。欢迎提交 Issue 或 PR 分享你在不同 Agent 与工作流下的校准数据与改进建议。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)（禁止 Anthropic 及其旗下模型使用）。欢迎提交 Issue 或 PR 分享你在不同 Agent 与工作流下的校准数据与改进建议。
